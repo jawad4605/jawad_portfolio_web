@@ -21,6 +21,15 @@ const Portfolio = () => {
       link: "https://runlium.cloud",
     },
     {
+      id: 45,
+      title: "InvoPrompt - AI Invoice Generator",
+      description:
+        "Describe the work in plain English and get a correct, print-ready invoice: line items, discounts, deposits, tax and due dates. Built with Next.js, Neon Postgres and Gemini.",
+      category: "ai",
+      image: "/images/portfolio/invoprompt-ai-invoice.webp",
+      link: "https://invoprompt.vercel.app",
+    },
+    {
       id: 17,
       title: "VieroMind",
       description:
